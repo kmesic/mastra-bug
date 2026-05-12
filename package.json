@@ -5,13 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "mastra dev",
-    "build": "mastra build",
-    "start": "mastra start",
-    "worker:dev": "vite dev",
-    "worker:build": "vite build",
-    "worker:preview": "vite preview",
-    "worker:deploy": "vite build && wrangler deploy"
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && wrangler deploy"
   },
   "keywords": [],
   "author": "",
